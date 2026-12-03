@@ -4,8 +4,8 @@ using namespace std;
 
 int main()
 {
-string wow = "waos";
+string hola = "hola";
 
-    cout << wow.size() << endl;
+    cout << hola.size() << endl;
     return 0;
 }
